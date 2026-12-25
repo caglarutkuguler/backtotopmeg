@@ -90,8 +90,8 @@ ok($bare === array_keys(['theme' => 1, 'background' => 1]) || (in_array('theme',
 ok(Configuration::$store['theme'] === 'baska-modulun-degeri', "baska modulun 'theme' degeri bozulmadi");
 ok(Configuration::$store['background'] === '#AABBCC', "baska modulun 'background' degeri bozulmadi");
 ok(Configuration::$store['BTTM_BACKGROUND'] === '#5D5D5D', 'BTTM_BACKGROUND varsayilani yazildi');
-ok(count(array_filter(array_keys(Configuration::$store), function ($k) { return strpos($k, 'BTTM_') === 0; })) === 24,
-   '24 onekli ayar yazildi (23 ayar + review nudge zaman damgasi)');
+ok(count(array_filter(array_keys(Configuration::$store), function ($k) { return strpos($k, 'BTTM_') === 0; })) === 26,
+   '26 onekli ayar yazildi (25 ayar + review nudge zaman damgasi)');
 
 echo "\n3) Kaldirma baska modulun anahtarina dokunuyor mu\n";
 $m->uninstall();

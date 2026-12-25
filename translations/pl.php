@@ -162,3 +162,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b02
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Dobrze, nie zapytamy ponownie.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Aktualizuj ten moduł jednym kliknięciem: zainstaluj darmowy moduł MEG Venture Updates.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Jak to działa';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Pierścień postępu czytania';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Rysuje pierścień wokół przycisku Do góry, który wypełnia się w miarę przewijania strony przez odwiedzającego, dzięki czemu przycisk pokazuje też, jaka część strony została przeczytana. Tylko w sklepie.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'Kolor pierścienia postępu';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Np.: #25B9D7';

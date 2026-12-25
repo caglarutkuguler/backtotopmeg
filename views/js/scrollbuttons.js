@@ -46,6 +46,61 @@
         });
     }
 
+    // How far the page has been read, 0 to 100: 0 at the top, 100 when the end of the page is in view.
+    function readingProgress() {
+        var doc = document.documentElement;
+        var track = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0) - window.innerHeight;
+        if (track <= 0) {
+            return 100;
+        }
+
+        return Math.max(0, Math.min(100, Math.round((window.scrollY / track) * 1000) / 10));
+    }
+
+    // A ring that follows the outline of the button and fills with the reading progress.
+    // It is drawn once and only its dash length changes on scroll - no animation of its own,
+    // so there is nothing to switch off for visitors who prefer reduced motion.
+    function addProgressRing(el, settings) {
+        var NS = 'http://www.w3.org/2000/svg';
+        var w = Math.max(1, settings.width);
+        var h = Math.max(1, settings.height);
+        var stroke = Math.max(2, Math.round(Math.min(w, h) / 13));
+        var svg = document.createElementNS(NS, 'svg');
+        var shape;
+
+        svg.setAttribute('class', 'ps-scrollbtn__ring');
+        svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('focusable', 'false');
+        if (settings.theme === 'default') {
+            shape = document.createElementNS(NS, 'ellipse');
+            shape.setAttribute('cx', w / 2);
+            shape.setAttribute('cy', h / 2);
+            shape.setAttribute('rx', (w - stroke) / 2);
+            shape.setAttribute('ry', (h - stroke) / 2);
+            // Start at twelve o'clock like a clock hand.
+            shape.setAttribute('transform', 'rotate(-90 ' + (w / 2) + ' ' + (h / 2) + ')');
+        } else {
+            shape = document.createElementNS(NS, 'rect');
+            shape.setAttribute('x', stroke / 2);
+            shape.setAttribute('y', stroke / 2);
+            shape.setAttribute('width', w - stroke);
+            shape.setAttribute('height', h - stroke);
+            shape.setAttribute('rx', Math.max(0, w * 0.25 - stroke / 2));
+            shape.setAttribute('ry', Math.max(0, h * 0.25 - stroke / 2));
+        }
+        shape.setAttribute('fill', 'none');
+        shape.setAttribute('stroke', settings.progressColor || '#25B9D7');
+        shape.setAttribute('stroke-width', stroke);
+        shape.setAttribute('pathLength', '100');
+        shape.setAttribute('stroke-dasharray', '0 100');
+        svg.appendChild(shape);
+        el.appendChild(svg);
+        el.classList.add('ps-scrollbtn--progress');
+
+        return shape;
+    }
+
     function initBackToTop(settings) {
         if (!settings || !settings.enabled) {
             return;
@@ -63,11 +118,19 @@
 
         applyCommonStyles(el, settings, 'bottom');
 
+        var ring = settings.progress ? addProgressRing(el, settings) : null;
+
         function refresh() {
             el.classList.toggle('ps-scrollbtn--visible', window.scrollY > 600);
+            if (ring) {
+                ring.setAttribute('stroke-dasharray', readingProgress() + ' 100');
+            }
         }
 
         window.addEventListener('scroll', refresh, { passive: true });
+        if (ring) {
+            window.addEventListener('resize', refresh);
+        }
         refresh();
 
         bindClick(el, settings, function () {

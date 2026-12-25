@@ -56,7 +56,7 @@ class Backtotopmeg extends Module
     {
         $this->name = 'backtotopmeg';
         $this->tab = 'administration';
-        $this->version = '2.2.3';
+        $this->version = '2.3.0';
         $this->author = 'MEG Venture';
         $this->need_instance = 0;
         $this->module_key = '94f25f128f4703813f076d5e25ca4ac0';
@@ -88,6 +88,9 @@ class Backtotopmeg extends Module
         self::cfgSet('scrollAnimation', 500);
         self::cfgSet('theme', 'fawesome');
         self::cfgSet('z_index', 999);
+        // 0, not false: PrestaShop 1.7 stores nothing for a new key whose value is false.
+        self::cfgSet('progress', 0);
+        self::cfgSet('progress_color', '#25B9D7');
         self::cfgSet('front_enable_stb', true);
         self::cfgSet('back_enable_stb', true);
         self::cfgSet('background_stb', '#5D5D5D');
@@ -126,6 +129,8 @@ class Backtotopmeg extends Module
         self::cfgDelete('scrollAnimation');
         self::cfgDelete('theme');
         self::cfgDelete('z_index');
+        self::cfgDelete('progress');
+        self::cfgDelete('progress_color');
         self::cfgDelete('front_enable_stb');
         self::cfgDelete('back_enable_stb');
         self::cfgDelete('background_stb');
@@ -416,6 +421,33 @@ class Backtotopmeg extends Module
                         'name' => 'z_index',
                         'label' => $this->l('Z-index'),
                     ],
+                    [
+                        'type' => 'switch',
+                        'label' => $this->l('Reading progress ring'),
+                        'name' => 'progress',
+                        'is_bool' => true,
+                        'values' => [
+                            [
+                                'id' => 'progress_on',
+                                'value' => true,
+                                'label' => $this->l('Yes'),
+                            ],
+                            [
+                                'id' => 'progress_off',
+                                'value' => false,
+                                'label' => $this->l('No'),
+                            ],
+                        ],
+                        'desc' => $this->l('Draws a ring around the Back to Top button that fills as the visitor scrolls down, so the button also shows how much of the page has been read. On the shop only.'),
+                    ],
+                    [
+                        'type' => 'color',
+                        'label' => $this->l('Progress ring color'),
+                        'name' => 'progress_color',
+                        'class' => 'traditionb',
+                        'size' => 20,
+                        'hint' => $this->l('Ex: #25B9D7'),
+                    ],
                 ],
                 'submit' => [
                     'title' => $this->l('Save'),
@@ -576,6 +608,8 @@ class Backtotopmeg extends Module
             'theme' => self::cfgGet('theme'),
             'scrollAnimation' => self::cfgGet('scrollAnimation'),
             'z_index' => self::cfgGet('z_index'),
+            'progress' => self::cfgGet('progress'),
+            'progress_color' => self::cfgGet('progress_color') ?: '#25B9D7',
         ];
     }
 
@@ -636,6 +670,7 @@ class Backtotopmeg extends Module
             'margin_x' => ['type' => 'int', 'label' => $this->l('Back to Top right margin')],
             'margin_y' => ['type' => 'int', 'label' => $this->l('Back to Top bottom margin')],
             'z_index' => ['type' => 'int', 'label' => $this->l('Back to Top z-index')],
+            'progress_color' => ['required' => true, 'type' => 'color', 'label' => $this->l('Progress ring color')],
         ]);
 
         if (!count($this->post_errors)) {
@@ -730,6 +765,9 @@ class Backtotopmeg extends Module
                 'scrollAnimation' => (int) self::cfgGet('scrollAnimation'),
                 'theme' => self::cfgGet('theme'),
                 'zIndex' => (int) self::cfgGet('z_index'),
+                // The ring is for shoppers reading a page; the back office never shows it.
+                'progress' => !$isBackOffice && (bool) self::cfgGet('progress'),
+                'progressColor' => Validate::isColor((string) self::cfgGet('progress_color')) ? (string) self::cfgGet('progress_color') : '#25B9D7',
             ],
             'scrollToBottomSettings' => [
                 'enabled' => $showBottom,

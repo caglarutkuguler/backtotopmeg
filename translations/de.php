@@ -162,3 +162,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b02
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'In Ordnung, wir fragen nicht erneut.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Updates für dieses Modul mit einem Klick: Installieren Sie das kostenlose Modul MEG Venture Updates.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'So funktioniert’s';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Lesefortschrittsring';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Zeichnet einen Ring um die Schaltfläche Nach oben, der sich beim Scrollen des Besuchers füllt, sodass die Schaltfläche auch anzeigt, wie viel der Seite bereits gelesen wurde. Nur im Shop.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'Farbe des Fortschrittsrings';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Bsp.: #25B9D7';

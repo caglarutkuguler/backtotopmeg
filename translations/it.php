@@ -162,3 +162,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b02
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Va bene, non lo chiederemo più.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Ricevi gli aggiornamenti di questo modulo con un clic: installa il modulo gratuito MEG Venture Updates.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Come funziona';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Anello di avanzamento della lettura';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Disegna un anello attorno al pulsante Torna su che si riempie man mano che il visitatore scorre la pagina, così il pulsante mostra anche quanta parte della pagina è stata letta. Solo sul negozio.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'Colore dell’anello di avanzamento';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Es.: #25B9D7';

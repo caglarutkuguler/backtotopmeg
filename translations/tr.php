@@ -162,3 +162,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b02
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Tamam, bir daha sormayacağız.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Bu modülün güncellemelerini tek tıkla almak için ücretsiz MEG Venture Updates modülünü kurun.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Nasıl çalışır';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Okuma ilerleme halkası';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Başa Dön düğmesinin etrafına, ziyaretçi sayfada aşağı indikçe dolan bir halka çizer. Böylece düğme sayfanın ne kadarının okunduğunu da gösterir. Yalnızca mağazada.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'İlerleme halkası rengi';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Örn: #25B9D7';

@@ -158,3 +158,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_c980491d2b999421c4aa1e
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_6ecbf3c5ab7a06f08c526f02bce2b2d6'] = 'Leave a review';
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b025bad5bc114'] = 'No thanks';
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Okay, we will not ask again.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Reading progress ring';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Draws a ring around the Back to Top button that fills as the visitor scrolls down, so the button also shows how much of the page has been read. On the shop only.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'Progress ring color';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Ex: #25B9D7';

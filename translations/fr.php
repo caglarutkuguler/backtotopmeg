@@ -162,3 +162,7 @@ $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_8ad4303b83a62fb6ca3b02
 $_MODULE['<{backtotopmeg}prestashop>megventurereviewnudge_4d170dcb0d03a0efa011c9193219bb68'] = 'Entendu, nous ne le redemanderons pas.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_2831420e2c343c00fc80bb8b4634e559'] = 'Recevez les mises à jour de ce module en un clic : installez le module gratuit MEG Venture Updates.';
 $_MODULE['<{backtotopmeg}prestashop>backtotopmeg_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Comment ça marche';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_b9fef0f9f3d57c8c0f9f6df0e1e47882'] = 'Anneau de progression de lecture';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_8d7ca1649257d1cc430484a3ee01485c'] = 'Dessine un anneau autour du bouton Retour en haut qui se remplit au fil du défilement du visiteur, afin que le bouton indique aussi la part de la page déjà lue. Uniquement sur la boutique.';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_286936b2f41f9345623159f963e0016f'] = 'Couleur de l’anneau de progression';
+$_MODULE['<{backtotopmeg}prestashop>backtotopmeg_e036928adda85e77be7ea8e651b897f4'] = 'Ex. : #25B9D7';

@@ -2,6 +2,12 @@
 
 All notable changes to **Smart Scroll Buttons** (`backtotopmeg`).
 
+## 2.3.0
+
+### Added
+
+- **Reading progress ring.** A ring around the Back to Top button fills as the visitor scrolls down, so the button also shows how much of the page has been read. Switch it on under *1. Back to Top button* and pick its color. It is off by default - after the update the button looks exactly as before - and it is shown on the shop only, not in the back office. The ring follows the shape of the button (circle or rounded square) and has no animation of its own.
+
 ## 2.2.3
 
 ### Fixed
